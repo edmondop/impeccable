@@ -35,7 +35,7 @@
 
 @media (min-width: 1100px) {
   .magazine-container {
-    background: white;
+    background: var(--color-paper);
     border-radius: 16px;
     padding: var(--spacing-lg);
   }

@@ -153,7 +153,7 @@ body {
   font-size: 16px;
   line-height: 1.625;
   color: var(--color-text);
-  background: var(--color-paper);
+  background: var(--color-bg);
   overflow-x: clip;
   min-height: 100vh;
   min-height: 100dvh;
@@ -915,8 +915,8 @@ code {
 
 .foundation-card {
   padding: var(--spacing-md);
-  background: white;
-  border: 1px solid var(--color-bg);
+  background: var(--color-paper);
+  border: 1px solid var(--color-mist);
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -1248,7 +1248,7 @@ code {
   width: 100%;
   height: 480px;
   border: none;
-  background: white;
+  background: var(--color-paper);
 }
 
 /* Details sidebar — editorial blocks, no cards.
@@ -2315,7 +2315,7 @@ code {
   height: 24px;
   border-radius: 50%;
   border: 1px solid var(--color-mist);
-  background: white;
+  background: var(--color-paper);
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -2358,7 +2358,7 @@ code {
   overflow: hidden;
   border: 1px solid var(--color-mist);
   text-decoration: none;
-  background: white;
+  background: var(--color-paper);
   transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, box-shadow 0.35s ease;
   will-change: transform, opacity;
 }
@@ -2438,7 +2438,7 @@ code {
 /* ---- Pattern tabs ---- */
 .patterns-tabbed {
   margin-bottom: var(--spacing-xl);
-  background: white;
+  background: var(--color-paper);
   border-radius: 8px;
   padding: var(--spacing-lg);
 }
@@ -2799,7 +2799,7 @@ code {
   gap: var(--spacing-xl);
   align-items: start;
   margin: 0 0 var(--spacing-xl);
-  background: white;
+  background: var(--color-paper);
   border-radius: 16px;
   padding: var(--spacing-lg);
   min-width: 0;
@@ -3250,7 +3250,7 @@ code {
 }
 
 .install-path-primary {
-  background: white;
+  background: var(--color-paper);
   border-radius: 16px;
   padding: var(--spacing-lg);
 }
